@@ -1,15 +1,22 @@
 # RefriScan
 
-**Industrial project · Dawlance**
+**Industrial project · Dawlance · April–September 2026**
 
-I worked on appliance diagnostics during my graduate traineeship. RefriScan belongs to Dawlance. The original system and its technical documentation are private.
+During my graduate traineeship, I worked on a diagnostic tool for refrigerator testing. RefriScan belongs to Dawlance. Its implementation, technical documentation and operating data remain private.
+
+**[Try the independent clock exercise](https://aamiralimashori.pages.dev/demos/refriscan/)** · [Project overview](https://aamiralimashori.pages.dev/projects/refriscan/)
+
+The examples here use invented readings and timing. They do not reproduce the company’s system.
 
 ## Try a read-only example
 
-The separate exercise uses only fictional readings and has no connection to the company's product.
+A separate Python exercise compares a fictional status report with an observation. Python 3.10 or later is enough. It runs locally without any device connection.
 
 ```sh
 python check_display.py
+python check_display.py --max-age 2
+python -m unittest -v
+python -m doctest -v check_display.py
 ```
 
-The sample exercise includes automated tests for checking its output.
+[Sample data](fan_trace.csv) · [All live demos](https://aamiralimashori.pages.dev/demos/) · [My portfolio](https://aamiralimashori.pages.dev/)
