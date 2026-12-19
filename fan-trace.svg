@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 992 442" width="992" height="442" role="img" aria-labelledby="name description">
+  <title id="name">Fan check over twelve seconds</title>
+  <desc id="description">Simulated. With a five-second limit, the ON report disagrees with the stopped fan at three seconds. At six seconds the same report is too old to compare. A fresh OFF report arrives at nine seconds. The fan is observed stopped at twelve seconds.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #142f42; font-size: 20px }
+    .title { font-size: 29px; font-weight: 700 }
+    .label { font-size: 18px; font-weight: 700; fill: #435b6d }
+    .meta { font-size: 16px; font-weight: 700; letter-spacing: 1.5px; fill: #496679 }
+    .soft { fill: #526b7b; font-size: 18px }
+    .pass { fill: #036957; font-weight: 700 }
+    .warn { fill: #a0421c; font-weight: 700 }
+    .wait { fill: #5a568d; font-weight: 700 }
+  </style>
+  <rect width="992" height="442" rx="18" fill="#f6f9fb"/>
+  <text class="title" x="27" y="44">Age of the last fan report</text>
+  <text class="meta" x="963" y="42" text-anchor="end">SIMULATED DATA</text>
+  <path d="M196 237H884" fill="none" stroke="#bacbd5" stroke-width="2"/>
+  <path d="M196 76V237 M368 76V237 M540 76V237 M712 76V237 M884 76V237" stroke="#d6e1e7" stroke-dasharray="4 5"/>
+  <path d="M482.67 147L712 75V147Z" fill="#fbe4ce"/>
+  <path d="M196 147H916" stroke="#af6641" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="27" y="153" class="warn">5 s limit</text>
+  <path d="M196 237L482.67 147 M712 237L884 183" stroke-width="5" fill="none" stroke="#007e70"/>
+  <path d="M482.67 147L712 75" stroke-width="5" stroke="#c45a25"/>
+  <path d="M712 76V221" stroke="#517085" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <path d="M705 211L712 221L719 211" stroke="#517085" stroke-width="3" fill="none"/>
+  <text class="soft" x="729" y="96">New report</text>
+  <text class="soft" x="729" y="119">resets age</text>
+  <g fill="#007e70" stroke="#fff" stroke-width="3">
+    <circle cx="196" cy="237" r="8"/><circle cx="368" cy="183" r="8"/>
+    <circle cx="540" cy="129" r="8" fill="#c45a25"/>
+    <circle cx="712" cy="237" r="8"/><circle cx="884" cy="183" r="8"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="196" y="215" class="pass">0 s</text>
+    <text x="340" y="169" class="pass">3 s</text>
+    <text x="515" y="111" class="warn">6 s</text>
+    <text x="676" y="213" class="pass">0 s</text>
+    <text x="884" y="170" class="pass">3 s</text>
+  </g>
+  <rect x="15" y="258" width="962" height="40" rx="6" fill="#e4edf3"/>
+  <path d="M18 344H974 M18 385H974" stroke="#d7e2ea"/>
+  <text x="27" y="285" class="label">Time</text>
+  <text x="27" y="327" class="label">Board</text>
+  <text x="27" y="371" class="label">Fan</text>
+  <text x="27" y="416" class="label">Result</text>
+  <g text-anchor="middle" transform="translate(196 0)">
+    <text y="285" font-weight="700">0 s</text>
+    <text y="327">ON</text>
+    <text y="371">Turning</text>
+    <text y="416" class="pass">Agree</text>
+  </g>
+  <g text-anchor="middle" transform="translate(368 0)">
+    <text y="285" font-weight="700">3 s</text>
+    <text y="327">ON</text>
+    <text y="371">Stopped</text>
+    <text y="416" class="warn">Disagree</text>
+  </g>
+  <g text-anchor="middle" transform="translate(540 0)">
+    <text y="285" font-weight="700">6 s</text>
+    <text y="327">ON</text>
+    <text y="371">Stopped</text>
+    <text y="416" class="warn">Stale</text>
+  </g>
+  <g text-anchor="middle" transform="translate(712 0)">
+    <text y="285" font-weight="700">9 s</text>
+    <text y="327">OFF</text>
+    <text y="371">No check</text>
+    <text y="416" class="wait">Unknown</text>
+  </g>
+  <g text-anchor="middle" transform="translate(884 0)">
+    <text y="285" font-weight="700">12 s</text>
+    <text y="327">OFF</text>
+    <text y="371">Stopped</text>
+    <text y="416" class="pass">Agree</text>
+  </g>
+</svg>

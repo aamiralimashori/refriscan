@@ -11,3 +11,5 @@ The separate exercise uses only fictional readings and has no connection to the 
 ```sh
 python check_display.py
 ```
+
+The sample exercise includes automated tests for checking its output.
